@@ -114,7 +114,11 @@ Seed 42 is used for all random draws. `outputs/run_log.json` records versions, s
 
 ## How to cite
 
-See `CITATION.cff`. Please cite the article and the archived version of this repository (Zenodo DOI).
+See `CITATION.cff`. Please cite the article and the archived version of this repository.
+
+- Code archive (Zenodo): https://doi.org/10.5281/zenodo.25197903
+- Data (Mendeley Data): https://doi.org/10.17632/wcfsx2nhsj.1
+- Repository: https://github.com/keylanami/zone-bounded-critic-saw
 
 ## License
 

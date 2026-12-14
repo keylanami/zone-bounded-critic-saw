@@ -508,7 +508,7 @@ def e10_s0(ds: Dataset, s0_original: pd.DataFrame, s0_corrected: pd.DataFrame) -
         ("S0-a paper-1 data, AHP weights", np.column_stack([X1[:, 0], c2, c3, X1[:, 3]]), np.array([1, 0, 1, 0], bool), w1),
         ("S0-b + C1 on one basis (UMK 2024 / zone floor)", np.column_stack([c1_corr, c2, c3, X1[:, 3]]), np.array([1, 0, 1, 0], bool), w1),
         ("S0-c + C4 Jakarta from BPS DKI", np.column_stack([c1_corr, c2, c3, c4_corr]), np.array([1, 0, 1, 0], bool), w1),
-        ("S0-d + C3 fleet removed (unsourced), AHP re-normalised", np.column_stack([c1_corr, c2, c4_corr]),
+        ("S0-d + C3 fleet set aside (no comparable data), AHP re-normalised", np.column_stack([c1_corr, c2, c4_corr]),
          np.array([1, 0, 0], bool), np.array([w1[0], w1[1], w1[3]]) / (w1[0] + w1[1] + w1[3])),
     ]
     Xd = steps[-1][1]

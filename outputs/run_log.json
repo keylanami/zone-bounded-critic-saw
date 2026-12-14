@@ -14,7 +14,7 @@
   ],
   "primary_scenario": "A",
   "data_file": "data/data_v3.csv",
-  "data_sha256": "8e38f549e70d00e7f1286cadce18b016cbcc26e644d3a25497f4fc0deb84113d",
+  "data_sha256": "5ec03aa5cfc2c79e4ed1df638326ccfccbdfa671f46ca0d997d9e7ad088c9157",
   "tables_written": 39,
-  "runtime_seconds": 5.9
+  "runtime_seconds": 6.5
 }

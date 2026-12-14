@@ -41,7 +41,7 @@ Minimum fare for the first 4 km and per-km bounds by zone. Kemenhub confirmed on
 ## 5. Paper-1 replication files
 
 - `s0_paper1_original.csv` — Table 2 of Hikmawati et al. (2026), IJTDI 10(1):130–147. C2 is labelled "min/10 km" in the article but the values are seconds per 10 km (TomTom).
-- `s0_paper1_corrected.csv` — the same five cities with three documented corrections: (i) C1 on one basis (UMK 2024 ÷ zone floor; Jakarta UMP 2024 ÷ Rp10,200), (ii) C4 Jakarta from BPS DKI (12,057,335 instead of the Polda Metro Jaya scope), (iii) C3 online fleet removed (no official source).
+- `s0_paper1_corrected.csv` — the same five cities with three documented corrections: (i) C1 on one basis (UMK 2024 ÷ zone floor; Jakarta UMP 2024 ÷ Rp10,200), (ii) C4 Jakarta from BPS DKI (12,057,335 instead of the Polda Metro Jaya scope), (iii) C3 online fleet set aside (comparable data are not available for all cities).
 
 ## 6. `metadata_level_year.csv`, `change_log.csv`
 
