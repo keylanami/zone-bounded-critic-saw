@@ -1,0 +1,4 @@
+criterion,label,unit,polarity_A,polarity_B,min,max,mean,sd_population,cv,max_over_min,city_min,city_max
+C1,UMK 2026,IDR/month,benefit,benefit,2827593.0,5729876.0,4273527.222222222,843894.2928663489,0.19747020411572955,2.0264146926378728,Yogyakarta,Jakarta
+C2,Population density,persons/km2,benefit,cost,4572.0,16165.0,9349.333333333334,3919.6099579195666,0.4192395134682936,3.535651793525809,Semarang,Jakarta
+C3,Poverty rate,% of population,cost,cost,2.59,9.77,5.2988888888888885,2.1545427173736087,0.4066027355077056,3.7722007722007724,Denpasar,Palembang

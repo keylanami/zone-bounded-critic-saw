@@ -1,0 +1,9 @@
+scenario,method,spearman_SAW_TOPSIS,kendall_SAW_TOPSIS,same_top,TOPSIS_top,TOPSIS_ranking
+A,CRITIC,0.9833333333333333,0.9444444444444445,True,Jakarta,Jakarta > Bandung > Surabaya > Denpasar > Makassar > Yogyakarta > Semarang > Medan > Palembang
+A,Entropy,0.9,0.7222222222222222,False,Bandung,Bandung > Jakarta > Yogyakarta > Surabaya > Denpasar > Makassar > Semarang > Medan > Palembang
+A,Equal,0.9500000000000001,0.8888888888888888,True,Jakarta,Jakarta > Bandung > Surabaya > Denpasar > Makassar > Yogyakarta > Semarang > Medan > Palembang
+A,Combined,0.9166666666666666,0.7777777777777778,False,Bandung,Bandung > Jakarta > Surabaya > Yogyakarta > Denpasar > Makassar > Semarang > Medan > Palembang
+B,CRITIC,0.9166666666666666,0.7777777777777778,True,Semarang,Semarang > Denpasar > Surabaya > Makassar > Palembang > Medan > Bandung > Jakarta > Yogyakarta
+B,Entropy,0.8666666666666667,0.7222222222222222,True,Denpasar,Denpasar > Semarang > Surabaya > Makassar > Palembang > Medan > Bandung > Yogyakarta > Jakarta
+B,Equal,0.8333333333333333,0.6666666666666666,True,Denpasar,Denpasar > Semarang > Surabaya > Makassar > Bandung > Jakarta > Palembang > Medan > Yogyakarta
+B,Combined,0.9,0.7777777777777778,True,Semarang,Semarang > Denpasar > Surabaya > Makassar > Palembang > Medan > Yogyakarta > Bandung > Jakarta

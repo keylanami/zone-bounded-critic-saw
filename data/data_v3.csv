@@ -1,0 +1,10 @@
+code,city,province,zone,C1_umk2026_idr_month,C2_density_persons_km2,C3_poverty_pct,C1_year,C2_year,C3_reference,geographic_level,zone_min_fare_idr,zone_max_fare_idr,flag
+A1,Bandung,Jawa Barat,I,4737678,14980,3.87,2026,2024,March 2024 (Susenas),city,8000,10000,
+A2,Medan,Sumatera Utara,I,4335198,8945,7.94,2026,2025,March 2024 (Susenas),city,8000,10000,
+A3,Palembang,Sumatera Selatan,I,4192837,4937,9.77,2026,2026 (projection),March 2024 (Susenas),city,8000,10000,C2 is a BPS 2026 projection; replace with BPS 2024 value from 'Kota Palembang Dalam Angka 2025' (task D1). Sensitivity: experiment E13.
+A4,Surabaya,Jawa Timur,I,5288796,8698,3.96,2026,2024,March 2024 (Susenas),city,8000,10000,
+A5,Jakarta,DKI Jakarta,II,5729876,16165,4.3,2026,2024,March 2024 (Susenas),province (DKI),10200,11200,Jakarta has no UMK: C1 = UMP DKI 2026. C2 and C3 are DKI-province values.
+A6,Semarang,Jawa Tengah,I,3701709,4572,4.03,2026,2024,March 2024 (Susenas),city,8000,10000,
+A7,Makassar,Sulawesi Selatan,III,4148179,8282,4.97,2026,2024,March 2024 (Susenas),city,9200,11000,
+A8,Yogyakarta,DI Yogyakarta,I,2827593,11562,6.26,2026,2024,March 2024 (Susenas),city,8000,10000,
+A9,Denpasar,Bali,I,3499879,6003,2.59,2026,2024,March 2024 (Susenas),city,8000,10000,

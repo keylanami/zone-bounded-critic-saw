@@ -1,0 +1,7 @@
+scenario,rule,CRITIC,Entropy,winner
+A,R1 LOO: trials in which the full-sample winner stays first (higher is better),8.0,8.0,tie
+A,R2 Monte Carlo +-10%: mean absolute rank shift (lower is better),0.36035555555555554,0.2561777777777778,Entropy
+A,R3 Bootstrap: mean width of the 95% weight intervals (lower is better),0.22314353574948378,0.4096716727824474,CRITIC
+B,R1 LOO: trials in which the full-sample winner stays first (higher is better),6.0,6.0,tie
+B,R2 Monte Carlo +-10%: mean absolute rank shift (lower is better),0.4063111111111111,0.2877777777777778,Entropy
+B,R3 Bootstrap: mean width of the 95% weight intervals (lower is better),0.20848413722178058,0.4162647074905652,CRITIC

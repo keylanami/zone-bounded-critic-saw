@@ -1,0 +1,10 @@
+code,city,rank_A_CRITIC,rank_B_CRITIC,shift_CRITIC_A_to_B,rank_A_Entropy,rank_B_Entropy,shift_Entropy_A_to_B
+A1,Bandung,2,7,5,2,6,4
+A2,Medan,7,8,1,7,8,1
+A3,Palembang,9,4,-5,9,3,-6
+A4,Surabaya,3,3,0,4,4,0
+A5,Jakarta,1,6,5,1,7,6
+A6,Semarang,8,1,-7,8,2,-6
+A7,Makassar,5,5,0,6,5,-1
+A8,Yogyakarta,6,9,3,5,9,4
+A9,Denpasar,4,2,-2,3,1,-2

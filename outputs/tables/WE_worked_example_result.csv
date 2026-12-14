@@ -1,0 +1,10 @@
+quantity,value
+"V (CRITIC-SAW), Bandung",0.8012198828724747
+"V (Entropy-SAW), Bandung",0.8156491925914214
+"Rank (CRITIC-SAW), Bandung",2
+"Rank (Entropy-SAW), Bandung",2
+V_min / V_max across cities (CRITIC),0.419201 / 0.852749
+V_min / V_max across cities (Entropy),0.338299 / 0.846015
+Zone of Bandung and bounds (IDR),I: 8000-10000
+"F2 fare (CRITIC-SAW), Bandung (IDR)",9762.291204748295
+"F2 fare (Entropy-SAW), Bandung (IDR)",9880.383405036997

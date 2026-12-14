@@ -1,0 +1,13 @@
+scenario,method,normalisation,w_C1,w_C2,w_C3,top_city,spearman_vs_baseline,mean_abs_rank_shift,ranking
+A,CRITIC,min-max (baseline),0.3019114407078072,0.32780822234810414,0.37028033694408874,Jakarta,1.0,0.0,Jakarta > Bandung > Surabaya > Denpasar > Makassar > Yogyakarta > Medan > Semarang > Palembang
+A,CRITIC,SAW linear ratio,0.22109803267410447,0.36817652676024937,0.41072544056564625,Jakarta,0.9666666666666667,0.4444444444444444,Jakarta > Bandung > Denpasar > Surabaya > Makassar > Yogyakarta > Semarang > Medan > Palembang
+A,CRITIC,vector (cost mirrored),0.19326803800563233,0.3601713565282847,0.44656060546608295,Jakarta,0.9666666666666667,0.4444444444444444,Jakarta > Bandung > Denpasar > Surabaya > Makassar > Yogyakarta > Semarang > Medan > Palembang
+A,Entropy,SAW linear ratio (baseline),0.11375184005777939,0.4990339812128462,0.3872141787293744,Jakarta,1.0,0.0,Jakarta > Bandung > Denpasar > Surabaya > Yogyakarta > Makassar > Medan > Semarang > Palembang
+A,Entropy,raw data,0.10728890537290639,0.4706808220510029,0.4220302725760907,Jakarta,1.0,0.0,Jakarta > Bandung > Denpasar > Surabaya > Yogyakarta > Makassar > Medan > Semarang > Palembang
+A,Entropy,min-max (0 ln 0 = 0),0.2773036410664758,0.4978601424394027,0.2248362164941215,Jakarta,0.9500000000000001,0.4444444444444444,Jakarta > Bandung > Surabaya > Yogyakarta > Denpasar > Makassar > Medan > Semarang > Palembang
+B,CRITIC,min-max (baseline),0.30684260958065157,0.41150002794118407,0.28165736247816425,Semarang,1.0,0.0,Semarang > Denpasar > Surabaya > Palembang > Makassar > Jakarta > Bandung > Medan > Yogyakarta
+B,CRITIC,SAW linear ratio,0.26195076102999787,0.43555881436474053,0.30249042460526154,Semarang,0.9833333333333333,0.2222222222222222,Semarang > Denpasar > Palembang > Surabaya > Makassar > Jakarta > Bandung > Medan > Yogyakarta
+B,CRITIC,vector (cost mirrored),0.1987639463289874,0.4575100871975443,0.3437259664734683,Denpasar,0.9666666666666667,0.4444444444444444,Denpasar > Semarang > Palembang > Surabaya > Makassar > Jakarta > Bandung > Medan > Yogyakarta
+B,Entropy,SAW linear ratio (baseline),0.11406438488558363,0.4976575257814609,0.3882780893329555,Denpasar,1.0,0.0,Denpasar > Semarang > Palembang > Surabaya > Makassar > Bandung > Jakarta > Medan > Yogyakarta
+B,Entropy,raw data,0.10728890537290639,0.4706808220510029,0.4220302725760907,Denpasar,1.0,0.0,Denpasar > Semarang > Palembang > Surabaya > Makassar > Bandung > Jakarta > Medan > Yogyakarta
+B,Entropy,min-max (0 ln 0 = 0),0.3452897515046646,0.3747512799656229,0.27995896852971247,Semarang,0.9166666666666666,0.8888888888888888,Semarang > Denpasar > Surabaya > Palembang > Jakarta > Makassar > Bandung > Medan > Yogyakarta

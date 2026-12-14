@@ -1,0 +1,33 @@
+scenario,method,protocol,cities_outside_zone,of,below_floor,above_ceiling
+A,CRITIC,P1 single reference (paper 1),8,9,8,0
+A,CRITIC,F1 zone floor x V/mean(V),7,9,5,2
+A,CRITIC,F2 zone interpolation (proposed),0,9,0,0
+A,CRITIC,F3 absolute-score interpolation (sensitivity),0,9,0,0
+A,Entropy,P1 single reference (paper 1),8,9,8,0
+A,Entropy,F1 zone floor x V/mean(V),7,9,5,2
+A,Entropy,F2 zone interpolation (proposed),0,9,0,0
+A,Entropy,F3 absolute-score interpolation (sensitivity),0,9,0,0
+A,Equal,P1 single reference (paper 1),8,9,8,0
+A,Equal,F1 zone floor x V/mean(V),7,9,5,2
+A,Equal,F2 zone interpolation (proposed),0,9,0,0
+A,Equal,F3 absolute-score interpolation (sensitivity),0,9,0,0
+A,Combined,P1 single reference (paper 1),8,9,8,0
+A,Combined,F1 zone floor x V/mean(V),7,9,5,2
+A,Combined,F2 zone interpolation (proposed),0,9,0,0
+A,Combined,F3 absolute-score interpolation (sensitivity),0,9,0,0
+B,CRITIC,P1 single reference (paper 1),6,9,4,2
+B,CRITIC,F1 zone floor x V/mean(V),6,9,5,1
+B,CRITIC,F2 zone interpolation (proposed),0,9,0,0
+B,CRITIC,F3 absolute-score interpolation (sensitivity),0,9,0,0
+B,Entropy,P1 single reference (paper 1),7,9,4,3
+B,Entropy,F1 zone floor x V/mean(V),7,9,5,2
+B,Entropy,F2 zone interpolation (proposed),0,9,0,0
+B,Entropy,F3 absolute-score interpolation (sensitivity),0,9,0,0
+B,Equal,P1 single reference (paper 1),6,9,4,2
+B,Equal,F1 zone floor x V/mean(V),6,9,5,1
+B,Equal,F2 zone interpolation (proposed),0,9,0,0
+B,Equal,F3 absolute-score interpolation (sensitivity),0,9,0,0
+B,Combined,P1 single reference (paper 1),6,9,2,4
+B,Combined,F1 zone floor x V/mean(V),7,9,5,2
+B,Combined,F2 zone interpolation (proposed),0,9,0,0
+B,Combined,F3 absolute-score interpolation (sensitivity),0,9,0,0

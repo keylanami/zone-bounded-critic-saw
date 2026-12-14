@@ -1,0 +1,11 @@
+date,version,city,field,old,new,reason,source
+2026-10-13,v1->v2,Medan,C2,8945 (2025),8902 (2024),Year harmonisation to 2024,BPS Sumatera Utara
+2026-10-13,v1->v2,All,C3 name,C3_affordability,C3_poverty_pct,"Column contains % poor population, not a fare ratio",BPS (Susenas March 2024)
+2026-10-13,v1->v2,Makassar,C1 source,Kemnaker list (weak),Kepgub Sulsel 2142/XII/Tahun 2025 (PPID PDF),Primary decree verified,https://admin.ppid.makassarkota.go.id/uploads/file/1767325024_402174e1e1b2a2a9c0b9.pdf
+2026-10-13,v1->v2,Denpasar,C1 source,Kemnaker list,Kepgub Bali 1021/03-M/HK/2025 (PDF),Primary decree verified,https://bursakerja.denpasarkota.go.id/files/image/UMK%202026.pdf
+2026-10-18,v2->v3,Palembang,C1 source,news article (no decree number),Kepgub Sumsel 982/KPTS/DISNAKERTRANS/2025,Decree number identified,https://www.sumselpers.com/2025/12/gubernur-sumsel-tetapkan-umk-palembang.html
+2026-10-18,v2->v3,Yogyakarta,C1 source,news article (no decree number),Kepgub DIY 443/2025,Decree number identified (city government portal),https://warta.jogjakota.go.id/detail/index/45552/pemkot-yogya-umumkan-umk-2026-rp-282-juta-alami-kenaikan-65-persen-2025-12-24
+2026-10-18,v2->v3,Medan,C1 source,GoodStats,"SK Gubsu 188.44/908/KPTS/2025 (detik.com, 24 Dec 2025)",Decree number and signing date confirmed; primary PDF still pending,https://www.detik.com/sumut/berita/d-8278149/daftar-umk-tahun-2026-33-kabupaten-kota-di-sumut-segini-besarannya
+2026-10-18,v2->v3,All,zone bounds,-,KP 667/2022 bounds confirmed for 2026,Kemenhub statement 13 Jul 2026: zone amounts unchanged,https://ekonomi.bisnis.com/read/20260713/98/1987635/jawaban-kemenhub-soal-aturan-turunan-perpres-ojol-sudah-terbit
+2026-10-18,v2->v3,Palembang,C2,4937 (2026 projection),"4937 (unchanged, flagged)","BPS 2024 table/PDF not reachable from the workspace; D1 stays open. Derived cross-checks: 4,825 (1.78 M / 369.22 km2) and 5,053 (1.78 M / 352.56 km2). Effect tested in E13.",https://palembangkota.bps.go.id/en/publication/2025/02/28/0208b66a6228c7c108c3f7c4/kota-palembang-dalam-angka-2025.html
+2026-10-19,v2->v3 (manuscript),Medan,C2,8902 (2024),8945 (2025),Aligned with the detailed CRITIC calculation file used in the manuscript (Medan density 2025),BPS Kota Medan

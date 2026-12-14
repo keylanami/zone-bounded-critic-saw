@@ -1,0 +1,17 @@
+scenario,method,indicator,expected_sign,spearman,p_value,n
+A,CRITIC,"Household expenditure per capita (RV07, Susenas 2024)",positive,0.8166666666666667,0.0072247852463587885,9
+A,CRITIC,Fare burden = zone floor x 60 / UMK (shares UMK with C1),negative,-0.45,0.22421610749233675,9
+A,Entropy,"Household expenditure per capita (RV07, Susenas 2024)",positive,0.8833333333333333,0.0015905004234978695,9
+A,Entropy,Fare burden = zone floor x 60 / UMK (shares UMK with C1),negative,-0.3,0.43284532670948234,9
+A,Equal,"Household expenditure per capita (RV07, Susenas 2024)",positive,0.7833333333333333,0.012519873019449885,9
+A,Equal,Fare burden = zone floor x 60 / UMK (shares UMK with C1),negative,-0.5333333333333333,0.13922686754397814,9
+A,Combined,"Household expenditure per capita (RV07, Susenas 2024)",positive,0.8833333333333333,0.0015905004234978695,9
+A,Combined,Fare burden = zone floor x 60 / UMK (shares UMK with C1),negative,-0.3,0.43284532670948234,9
+B,CRITIC,"Household expenditure per capita (RV07, Susenas 2024)",positive,0.08333333333333334,0.831214097710308,9
+B,CRITIC,Fare burden = zone floor x 60 / UMK (shares UMK with C1),negative,0.0,1.0,9
+B,Entropy,"Household expenditure per capita (RV07, Susenas 2024)",positive,0.0,1.0,9
+B,Entropy,Fare burden = zone floor x 60 / UMK (shares UMK with C1),negative,0.08333333333333334,0.831214097710308,9
+B,Equal,"Household expenditure per capita (RV07, Susenas 2024)",positive,0.33333333333333337,0.38071318167686347,9
+B,Equal,Fare burden = zone floor x 60 / UMK (shares UMK with C1),negative,-0.11666666666666665,0.765007942926146,9
+B,Combined,"Household expenditure per capita (RV07, Susenas 2024)",positive,-0.21666666666666667,0.5755148957119259,9
+B,Combined,Fare burden = zone floor x 60 / UMK (shares UMK with C1),negative,0.09999999999999999,0.797971695234851,9

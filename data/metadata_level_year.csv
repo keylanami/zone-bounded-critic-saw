@@ -1,0 +1,10 @@
+code,city,zone,C1_level,C1_year,C2_level,C2_year,C3_level,C3_period,sources_checked_on
+A1,Bandung,I,city (UMK),2026,city,2024,city,March 2024,fill in when re-checking the link
+A2,Medan,I,city (UMK),2026,city,2024,city,March 2024,2026-10-18
+A3,Palembang,I,city (UMK),2026,city,2026 (projection),city,March 2024,2026-10-18
+A4,Surabaya,I,city (UMK),2026,city,2024,city,March 2024,fill in when re-checking the link
+A5,Jakarta,II,province (UMP DKI),2026,province (DKI),2024,province (DKI),March 2024,fill in when re-checking the link
+A6,Semarang,I,city (UMK),2026,city,2024,city,March 2024,fill in when re-checking the link
+A7,Makassar,III,city (UMK),2026,city,2024,city,March 2024,fill in when re-checking the link
+A8,Yogyakarta,I,city (UMK),2026,city,2024,city,March 2024,2026-10-18
+A9,Denpasar,I,city (UMK),2026,city,2024,city,March 2024,fill in when re-checking the link
