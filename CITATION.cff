@@ -3,7 +3,7 @@ cff-version: 1.2.0
 message: "If you use this software or data, please cite the article and this archived version."
 title: "ZB-CRITIC-SAW: zone-bounded CRITIC-SAW with Entropy-SAW benchmarking for minimum fare recommendation"
 version: 1.0.1
-doi: 10.5281/zenodo.25197903
+doi: 10.5281/zenodo.25197902
 repository-code: "https://github.com/keylanami/zone-bounded-critic-saw"
 date-released: 2026-12-15
 license: MIT
