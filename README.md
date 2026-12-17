@@ -1,4 +1,4 @@
-# ZB-CRITIC–SAW
+# ZONE-BOUNDED-CRITIC–SAW
 
 **Zone-bounded CRITIC–SAW with Entropy–SAW benchmarking for multi-criteria minimum fare recommendation in online transportation.**
 
